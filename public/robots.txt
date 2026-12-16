@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://construction-company-52468f.netlify.app/sitemap.xml
